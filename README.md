@@ -12,7 +12,7 @@
 
 - Windows で毎日使うものを、自分の手で作り直しています
 - IME やデスクトップシェルなど、低いレイヤーから全部書くのが好き
-- よく使う言語は Rust / TypeScript / C++
+- よく使う言語は Rust / TypeScript / Python
 
 ## 🛠 Tech Stack
 
