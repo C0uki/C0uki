@@ -11,7 +11,7 @@
 ## 👾 About me
 
 - Windows で毎日使うものを、自分の手で作り直しています
-- IME、デスクトップシェル、動画編集ソフトなど、低いレイヤーから全部書くのが好き
+- IME やデスクトップシェルなど、低いレイヤーから全部書くのが好き
 - よく使う言語は Rust / TypeScript / C++
 
 ## 🛠 Tech Stack
@@ -22,28 +22,27 @@
 
 ## 🚀 Featured
 
-<p align="center">
-  <a href="https://github.com/C0uki/Ohagey"><img src="https://github-readme-stats.vercel.app/api/pin/?username=C0uki&repo=Ohagey&theme=tokyonight&hide_border=true&cache_seconds=86400" /></a>
-  <a href="https://github.com/C0uki/beautiful-wallpaper"><img src="https://github-readme-stats.vercel.app/api/pin/?username=C0uki&repo=beautiful-wallpaper&theme=tokyonight&hide_border=true&cache_seconds=86400" /></a>
-</p>
-
 | | |
 |---|---|
 | 🍡 **[おはぎー (Ohagey)](https://github.com/C0uki/Ohagey)** | azooKey のニューラルかな漢字変換を使った、Windows 向け日本語 IME |
 | 🎨 **[beautiful-wallpaper](https://github.com/C0uki/beautiful-wallpaper)** | 壁紙が配色を決める、Windows 用デスクトップシェル |
 
-### その他の作品
+## 🍴 フォークして改良しているもの
 
-- 🎬 [effectcraft](https://github.com/C0uki/effectcraft) — Rust で一から書いたモーショングラフィックス／合成ツール
-- 🎞 [filmcraft](https://github.com/C0uki/filmcraft) — Rust で一から書いたノンリニア動画編集ソフト
-- 🖱 [rovyl](https://github.com/C0uki/rovyl) — 中ボタン長押しで開く Windows 用ラジアルランチャー
-- 💡 [youtube-ambilight](https://github.com/C0uki/youtube-ambilight) — YouTube にアンビエントライトを付ける拡張機能
+元の作品は、それぞれの作者によるものです。私はフォークして、主に日本語化をしています。
+
+| フォーク | どんなソフトか | 私がしたこと | 元の作品 |
+|---|---|---|---|
+| 🎬 [effectcraft](https://github.com/C0uki/effectcraft) | モーショングラフィックス／合成ツール | 日本語訳の追加・改善 | [storytold/effectcraft](https://github.com/storytold/effectcraft) |
+| 🎞 [filmcraft](https://github.com/C0uki/filmcraft) | ノンリニア動画編集ソフト | 日本語訳の追加・改善 | [storytold/filmcraft](https://github.com/storytold/filmcraft) |
+| 🖱 [rovyl](https://github.com/C0uki/rovyl) | 中ボタン長押しで開く Windows 用ラジアルランチャー | 日本語化 | [arshit09/rovyl](https://github.com/arshit09/rovyl) |
+| 💡 [youtube-ambilight](https://github.com/C0uki/youtube-ambilight) | YouTube にアンビエントライトを付ける拡張機能 | 日本語化と、非公式の改変版の作成 | [WesselKroos/youtube-ambilight](https://github.com/WesselKroos/youtube-ambilight) |
 
 ## 📊 Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=C0uki&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=C0uki&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=C0uki&theme=tokyonight" alt="C0uki の GitHub 統計" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=C0uki&theme=tokyonight" alt="リポジトリごとの使用言語" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:2CB1F5,100:7F5AF0&height=120&section=footer" width="100%" />
